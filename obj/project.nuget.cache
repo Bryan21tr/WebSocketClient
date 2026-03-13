@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "D0ATJIN18n4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\elhernandez\\source\\C#\\WebSocket\\WebSocketClient\\WebSocketClient.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\elhernandez\\.nuget\\packages\\websocketsharp.netcore\\1.0.0\\websocketsharp.netcore.1.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

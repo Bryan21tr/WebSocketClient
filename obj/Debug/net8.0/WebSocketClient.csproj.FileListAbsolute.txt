@@ -1,0 +1,17 @@
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\bin\Debug\net8.0\WebSocketClient.exe
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\bin\Debug\net8.0\WebSocketClient.deps.json
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\bin\Debug\net8.0\WebSocketClient.runtimeconfig.json
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\bin\Debug\net8.0\WebSocketClient.dll
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\bin\Debug\net8.0\WebSocketClient.pdb
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\bin\Debug\net8.0\WebSocketSharp.NetCore.dll
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\WebSocketClient.csproj.AssemblyReference.cache
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\WebSocketClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\WebSocketClient.AssemblyInfoInputs.cache
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\WebSocketClient.AssemblyInfo.cs
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\WebSocketClient.csproj.CoreCompileInputs.cache
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\WebSocke.86C3BA9B.Up2Date
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\WebSocketClient.dll
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\refint\WebSocketClient.dll
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\WebSocketClient.pdb
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\WebSocketClient.genruntimeconfig.cache
+C:\Users\elhernandez\source\C#\WebSocket\WebSocketClient\obj\Debug\net8.0\ref\WebSocketClient.dll
